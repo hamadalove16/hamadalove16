@@ -1,16 +1,47 @@
-## Hi there 👋
+# hamadalove16
 
-<!--
-**hamadalove16/hamadalove16** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**プロダクト企画・開発推進 × AI支援開発**
 
-Here are some ideas to get you started:
+Webサービスの改善に、課題整理・要件定義から、
+AIを活用した実装・検証まで取り組んでいます。
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+「何を作るか」だけでなく、「なぜ必要か」「どこまで作るか」
+「何を確認すれば完了といえるか」を明確にすることを大切にしています。
+
+## 主な取り組み
+
+### プロダクトの課題整理・仕様設計
+利用者や業務の課題を、開発に取り組めるIssueへ具体化。
+対象ユーザー、機能要件、受け入れ基準を整理し、
+複数の改修にまたがる依存関係や実施順序を明確にしています。
+
+### SEOを支える実装改善
+構造化データを複数出力できる共通基盤の実装や、
+求人情報のメタデータ取得処理の改善に取り組みました。
+機能の追加だけでなく、既存の出力を維持する回帰テストも整備しています。
+
+### 継続的な品質チェックの整備
+LPの検査設定・型エラーを見直し、
+GitHub Actionsによるlint・型チェック・ビルドの自動実行を整備。
+変更のたびに品質を確認できる開発基盤づくりに取り組んでいます。
+
+### 利用者の操作体験の改善
+選考管理画面の絞り込み機能を実装。
+一覧と詳細の移動、スマートフォンでの戻る操作など、
+一連の操作を通して意図した状態が保たれるよう改善しました。
+
+## AIを活用した開発
+
+AIをコード生成だけでなく、調査・実装・レビューに活用しています。
+レビュー用の指示やチェックリストの整理にも取り組み、
+生成された内容を差分確認やテストで検証する進め方を重視しています。
+
+## 取り組みに用いた技術・ツール
+
+Ruby / Ruby on Rails / TypeScript / Vue.js / Nuxt
+RSpec / Vitest / GitHub Actions / Codex / Claude Code
+
+---
+
+業務上の非公開リポジトリでの活動は、担当内容を一般化して紹介しています。
+ソースコード、内部URL、未公開の事業数値は掲載していません。
